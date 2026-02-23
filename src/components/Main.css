@@ -1,0 +1,22 @@
+/* Main container fills viewport and centers hero content */
+.main-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ffffff;
+  font-weight: 750;
+}
+
+/* Subtitle */
+.hero p {
+  font-size: 1.2rem;
+  color: white;
+  max-width: 800px;
+}
+

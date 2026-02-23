@@ -1,0 +1,26 @@
+.about {
+  padding: 100px 20px;
+}
+
+.about h2 {
+  font-size: 2.7rem;
+  margin-bottom: 20px;
+  font-weight: 650;
+  color: white;
+}
+
+.about p {
+  font-size: 1.25rem;
+  max-width: 700px;
+  line-height: 1.7;
+  color: white;
+  opacity: 0.95;
+  margin: 0 auto;
+}
+
+.about h5 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+

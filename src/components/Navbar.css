@@ -1,0 +1,70 @@
+/* Navbar container */
+.navbar-container {
+  width: 100%;
+  position: fixed;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Desktop menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 55px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-shadow: white 0px 0px 2px;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;   /* removes underline */
+}
+
+/* Hover effect for desktop menu links */
+.nav-menu li a:hover,
+.scale-on-hover:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 3px orange;
+  transition: transform 0.25s ease;
+}
+
+/* Mobile hamburger button */
+.nav-mobile {
+  display: none;  /* hidden on desktop */
+  position: absolute;
+  right: 25px;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile dropdown menu - 768px - Small screens or tablets*/
+@media (max-width: 768px) { 
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.863);
+    padding: 15px 0;
+    width: 80%;
+    border-radius: 10px;
+    display: none;  /* hidden by default */
+  }
+
+  .nav-menu.active {
+    display: flex; /* shown when menuOpen is true */
+  }
+
+  .nav-mobile {
+    display: block; /* show hamburger on mobile */
+  }
+}

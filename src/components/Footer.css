@@ -1,0 +1,51 @@
+/* Footer Properties */
+.footer {
+  width: 100%;
+  padding: 25px 0;
+  position: relative;
+  backdrop-filter: blur(8px);
+  background: rgba(0,0,0,0.25);
+  color: white;
+  z-index: 10;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.footer-links a:hover,
+.footer-socials a:hover svg {
+  transform: scale(1.2);
+  text-shadow: 0 0 2px orange;
+  filter: drop-shadow(0 0 2px orange);
+  transition: 0.25s;
+}
+
+/* Social icons */
+.footer-socials {
+  display: flex;
+  gap: 20px;
+  font-size: 1.4rem;
+  color: white;
+  transition: 0.25s;
+}
+
+.footer-socials a {
+  color: white;
+  transition: 0.25s;
+}

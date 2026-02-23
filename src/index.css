@@ -1,0 +1,25 @@
+hr  {
+    color: rgb(255, 255, 255);
+}
+
+/* Section base layer */
+section, .content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+/* Global font + text alignment */
+body,
+button,
+textarea {
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+}
+
+
+
+
+
+
+
